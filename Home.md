@@ -60,3 +60,19 @@ Welcome to the teste2 wiki!
 | RF57   | 1     | Sistema - Informar Cancelamento de Consulta ao Colaborador | Sistema | Informar automaticamente colaborador sobre cancelamento de consulta via email. | SHOULD |
 | RF58   | 1     | Sistema - Envio Automático de Faturas | Sistema | Permitir envio automático de faturas ao cliente via email. | COULD |
 | RF59   | 1     | Sistema - Notificação de Pagamento | Sistema | Notificar cliente 5 dias antes de finalizar prazo de 30 dias para pagamento. | COULD |
+
+
+
+*RNF
+
+| Código | Grupo | Requisito              | Ator    | Descrição                                                  | Prioridade |
+|--------|-------|------------------------|---------|------------------------------------------------------------|------------|
+| RNF01  | 2     | Browser                | Sistema | Funcionamento em diferentes browsers (Firefox, Chrome, IE, Safari). | MUST       |
+| RNF02  | 2     | Plataforma             | Sistema | Possibilidade de expansão para dispositivos móveis.       | WOULD      |
+| RNF03  | 2     | Browser                | Sistema | Retrocompatibilidade com browsers mais antigos.            | WOULD      |
+| RNF04  | 2     | Proteção de Dados      | Sistema | Cumprir legislação do RGPD.                                 | SHOULD     |
+| RNF05  | 2     | Linguagem de Programação | Sistema | Desenvolvimento em plataformas Microsoft.                  | MUST       |
+| RNF06  | 2     | Base de Dados          | Sistema | Base de dados relacional (SQL Server).                    | MUST       |
+| RNF07  | 2     | Segurança              | Sistema | Encriptação de todas as passwords gravadas na base de dados. | MUST       |
+| RNF08  | 2     | Acessibilidade         | Sistema | Conformidade com WCAG (Diretrizes de Acessibilidade para o Conteúdo da Web). | COULD      |
+| RNF09  | 2     | Diagnóstico            | Sistema | Logar erros da aplicação.                                   | COULD      |
